@@ -1,16 +1,14 @@
-## Hi there 👋
+Hi, I'm Aarav. 👋
+Founder and vibe coder, learning by building in public.
 
-<!--
-**Aarav-Modi48/Aarav-Modi48** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I like AI that helps me think, not AI that decides for me.
 
-Here are some ideas to get you started:
+🛠 Building now
+Idea Shaper: shape your idea, lock your decisions, then build only what you agreed to. Early version.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🎼 Next
+Test Idea Shaper with real users
+Design the other two pieces of a three-part skill system
+🤝 Say hello
+
+Try the skill and tell me where it breaks. I'm on X: @CosmicCata80163
